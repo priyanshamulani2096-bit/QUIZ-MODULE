@@ -1,0 +1,20 @@
+#CATEGORY: DSA
+Which data structure uses FIFO?,Stack|Queue|Tree|Graph,Queue
+Python uses which data structure for recursion?,Queue|Stack|Heap|List,Stack
+Best case time complexity of Binary Search?,O(n)|O(log n)|O(n2)|O(1),O(log n)
+Which sorting is stable?,Quick|Merge|Heap|Selection,Merge
+Which is non-linear DS?,Array|Queue|Tree|Stack,Tree
+
+#CATEGORY: DBMS
+What is SQL?,Programming language|Query language|OS|Compiler,Query language
+DBMS stands for?,Data Base Model System|Database Management System|Data Manage System|None,Database Management System
+Primary key is?,Unique & Not NULL|NULL allowed|Duplicate allowed|None,Unique & Not NULL
+Which joins tables?,JOIN|SELECT|DELETE|UPDATE,JOIN
+Normalization reduces?,Redundancy|Speed|Size|Security,Redundancy
+
+#CATEGORY: PYTHON
+Python is?,Low level|High level|Machine language|None,High level
+Which keyword defines a function?,func|define|def|fun,def
+List is?,Mutable|Immutable|Constant|None,Mutable
+Which operator for power?,^|**|%|//,**
+Dictionaries store?,Ordered pairs|Key-value pairs|Characters|Loops,Key-value pairs
